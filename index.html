@@ -1,126 +1,150 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Portfolio | Nurali</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akbolat Sergeev</title>
 
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0f0f0f;
-      color: #fff;
-    }
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f0f0f;
+            color: #ffffff;
+        }
 
-    header {
-      padding: 70px 20px;
-      text-align: center;
-      background: linear-gradient(135deg, #111, #222);
-    }
+        header {
+            text-align: center;
+            padding: 100px 20px;
+        }
 
-    h1 {
-      font-size: 42px;
-      margin-bottom: 10px;
-    }
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
 
-    p {
-      color: #bbb;
-      line-height: 1.6;
-    }
+        h2 {
+            color: #a855f7;
+        }
 
-    .container {
-      max-width: 900px;
-      margin: auto;
-      padding: 40px 20px;
-    }
+        p {
+            max-width: 600px;
+            margin: 10px auto;
+            line-height: 1.6;
+        }
 
-    .card {
-      background: #1a1a1a;
-      padding: 20px;
-      border-radius: 12px;
-      margin-top: 20px;
-      transition: 0.3s;
-    }
+        .buttons {
+            margin-top: 20px;
+        }
 
-    .card:hover {
-      transform: translateY(-3px);
-      background: #222;
-    }
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: white;
+            background: #a855f7;
+            transition: 0.3s;
+        }
 
-    a {
-      color: #4da3ff;
-      text-decoration: none;
-    }
+        .btn:hover {
+            background: #9333ea;
+        }
 
-    .btn {
-      display: inline-block;
-      margin-top: 10px;
-      padding: 10px 15px;
-      background: #4da3ff;
-      color: #000;
-      border-radius: 8px;
-      font-weight: bold;
-    }
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
 
-    footer {
-      text-align: center;
-      padding: 30px;
-      color: #666;
-      font-size: 14px;
-    }
-  </style>
+        .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 15px;
+            width: 300px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #a855f7;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .telegram {
+            font-size: 20px;
+            text-decoration: none;
+            color: #a855f7;
+        }
+    </style>
 </head>
-
 <body>
 
 <header>
-  <h1>Nurali Portfolio</h1>
-  <p>IT Student | Cybersecurity | Startup Builder</p>
+    <h1>Сергеев Акболат</h1>
+    <p>Разрабатываю решения, которые предотвращают несчастные случаи на железной дороге.</p>
+
+    <div class="buttons">
+        <a href="#about" class="btn">О себе</a>
+        <a href="#projects" class="btn">Проекты</a>
+    </div>
 </header>
 
-<div class="container">
-
-  <h2>🚀 Проект</h2>
-
-  <div class="card">
-    <h3>My First Startup</h3>
+<section id="about">
+    <h2>О себе</h2>
     <p>
-      Веб-платформа, разработанная как первый стартап проект с деплоем через Vercel.
+        Сергеев Акболат — студент 1 курса Astana IT University.
+        <br><br>
+        Занимаюсь разработкой цифровых продуктов и стартап-проектов.
+        Сейчас работаю над системой для КТЖ, направленной на защиту жизни людей
+        и предотвращение несчастных случаев на железной дороге.
+        <br><br>
+        Интересуюсь разработкой, автоматизацией и созданием решений,
+        которые можно масштабировать в реальный бизнес.
     </p>
+</section>
 
-    <a href="https://app-a-kappa.vercel.app/" target="_blank" class="btn">
-      Открыть проект
-    </a>
-  </div>
+<section id="projects">
+    <h2>Проекты</h2>
 
-  <h2 style="margin-top:40px;">👨‍💻 Обо мне</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Editex</h3>
+            <p>Платформа, связанная с разработкой и цифровыми решениями.</p>
+            <a href="https://app-a-kappa.vercel.app/" target="_blank">Открыть</a>
+        </div>
 
-  <div class="card">
-    <p>
-      Я студент 1 курса Esil University, направление “Информационные технологии и Защита данных”, город Астана.
-      Занимаюсь разработкой, стартапами и изучением кибербезопасности.
-    </p>
-
-    <p><b>Создатель сайта:</b> Керимтаев Нурали</p>
-  </div>
-
-  <h2 style="margin-top:40px;">📩 Контакты</h2>
-
-  <div class="card">
-    <p>📸 Instagram: 
-      <a href="https://www.instagram.com/qsaerro/" target="_blank">@qsaerro</a>
-    </p>
-
-    <p>✈️ Telegram: 
-      <a href="https://t.me/LinguaTone" target="_blank">LinguaTone</a>
-    </p>
-  </div>
-
-</div>
+        <div class="card">
+            <h3>RailGuard</h3>
+            <p>Система мониторинга и датчиков для железных дорог.</p>
+            <p><b>Цель — защита жизни людей и предотвращение аварий.</b></p>
+            <span>🚧 Сайт в разработке</span>
+        </div>
+    </div>
+</section>
 
 <footer>
-  © 2026 Nurali. Built with HTML • Deployed via GitHub / Vercel
+    <h2>Контакты</h2>
+    <a href="https://t.me/neumoly" target="_blank" class="telegram">
+        📩 Telegram: @neumoly
+    </a>
 </footer>
 
 </body>
